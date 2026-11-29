@@ -80,6 +80,7 @@ else { Write-Warning 'no xc2\xc2.ico: the exe gets no icon' }
 Put 'xc2\supported_builds.txt'         # the launcher's dump check
 Put 'xc2\src\xc2_stub.cpp'
 Put 'xc2\src\xc2_modules.h'
+Put 'tools\report.py'                # About > Record a report (run with the bundled Python)
 CopyTree (Join-Path $root 'third_party\nxrecomp\recomp\include') (Join-Path $Out 'third_party\nxrecomp\recomp\include')
 Say 'engine        xc2_nvnhle_setup.py (+ xcde_setup.py, xc2_setup.py it builds on), nup_extract.py, site lists, the exe stub, the recompiler headers'
 
