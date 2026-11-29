@@ -48,6 +48,10 @@ shared.NVNHLE_URL = "https://github.com/Duck912/xc2-ns2-recomp/releases/download
 GAME_ENV = dict(base.GAME_ENV)
 GAME_ENV.update({
     "NXRT_NVN_BACKEND": "n2den",
+    # pipelines prepared like Kirby's and XC:DE's: compute shaders compiled in the background at creation (idle priority),
+    # and every stored compute program precompiled before the first frame behind the "Preparing pipelines" splash
+    "EDEN_NX2_NVN_COMPUTE_AT_CREATE": "idle",
+    "EDEN_NX2_NVN_PRECOMPILE": "1",
 })
 
 
