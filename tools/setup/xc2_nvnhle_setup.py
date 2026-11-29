@@ -43,7 +43,7 @@ ICON = Path("xc2") / "xc2.ico"
 # program runs XC2 (its default), with XC2's main hooks armed.
 #: The prebuilt NVN-HLE library: the same build (and SHA-256) as xcde-ns2-recomp 0.1.0, attached to this repository's
 #: own v0.1.0 release. XC2_NVNHLE_DIST (or XCDE_NVNHLE_DIST) still wins for a library built locally.
-shared.NVNHLE_URL = "https://github.com/Duck912/xc2-ns2-recomp/releases/download/v0.1.1/n2den-nvnhle-0.3.0-windows-x64.zip"
+shared.NVNHLE_URL = "https://github.com/Duck912/xc2-ns2-recomp/releases/download/v0.1.2/n2den-nvnhle-0.4.0-windows-x64.zip"
 
 GAME_ENV = dict(base.GAME_ENV)
 GAME_ENV.update({
